@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Family Legacy Festival – Core Team Application</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f9f7f1;
+    color: #2a3a1a;
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #ccc;
+  }
+  h1, h2 {
+    color: #1b3a0a;
+  }
+  section {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #c4d1a1;
+  }
+  label {
+    display: block;
+    margin: 0.5rem 0 0.2rem;
+    font-weight: bold;
+  }
+  input[type="text"],
+  input[type="email"],
+  textarea,
+  select {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #a3b17a;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+  textarea {
+    resize: vertical;
+  }
+  .checkbox-group,
+  .radio-group {
+    margin: 0.5rem 0 1rem;
+  }
+  .checkbox-group label,
+  .radio-group label {
+    font-weight: normal;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .hidden {
+    display: none;
+  }
+  button {
+    background-color: #2a5d0a;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #1f4507;
+  }
+  .required-star {
+    color: red;
+  }
+</style>
+</head>
+<body>
+
+<h1>Family Legacy Festival – Core Team Application</h1>
+<p>We are building a 3-day family-centered camping experience focused on generational wealth, land ownership, trades, education, and community structure.</p>
+<p>This is more than an event—this is a movement toward building strong families and sustainable ecosystems.</p>
+<p>We are currently selecting a core team of aligned individuals who are ready to contribute, collaborate, and help bring this vision to life.</p>
+<p>If that’s you, apply below.</p>
+
+<form id="coreTeamForm" action="https://formspree.io/f/mgonrpdv" method="POST">
+
+  <!-- SECTION 1 -->
+  <section>
+    <h2>Section 1: Basic Information</h2>
+    <label for="fullName">Full Name <span class="required-star">*</span></label>
+    <input type="text" id="fullName" name="fullName" required />
+
+    <label for="phoneNumber">Phone Number <span class="required-star">*</span></label>
+    <input type="text" id="phoneNumber" name="phoneNumber" required />
+
+    <label for="emailAddress">Email Address <span class="required-star">*</span></label>
+    <input type="email" id="emailAddress" name="emailAddress" required />
+
+    <label for="cityState">City & State <span class="required-star">*</span></label>
+    <input type="text" id="cityState" name="cityState" required />
+
+    <label>Are you available for a 3-day in-person camping event? <span class="required-star">*</span></label>
+    <div class="radio-group" id="availabilityGroup">
+      <label><input type="radio" name="availability" value="Yes" required /> Yes</label>
+      <label><input type="radio" name="availability" value="No" /> No</label>
+      <label><input type="radio" name="availability" value="Maybe" /> Maybe (explain)</label>
+    </div>
+
+    <label for="maybeExplain" id="maybeExplainLabel" class="hidden">If maybe, explain:</label>
+    <textarea id="maybeExplain" name="maybeExplain" rows="3" class="hidden"></textarea>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section>
+    <h2>Section 2: Your Role & Interest</h2>
+    <label>Which role(s) are you interested in? <span class="required-star">*</span></label>
+    <div class="checkbox-group" id="rolesGroup">
+      <label><input type="checkbox" name="roles" value="Operations / Logistics" /> Operations / Logistics</label>
+      <label><input type="checkbox" name="roles" value="Community Coordinator" /> Community Coordinator</label>
+      <label><input type="checkbox" name="roles" value="Workshop Leader / Educator" /> Workshop Leader / Educator</label>
+      <label><input type="checkbox" name="roles" value="Vendor / Food Provider" /> Vendor / Food Provider</label>
+      <label><input type="checkbox" name="roles" value="Marketing / Content Creation" /> Marketing / Content Creation</label>
+      <label><input type="checkbox" name="roles" value="Kids Program Coordinator" /> Kids Program Coordinator</label>
+      <label><input type="checkbox" name="roles" value="Land / Property Support" /> Land / Property Support</label>
+      <label><input type="checkbox" name="roles" value="General Volunteer" /> General Volunteer</label>
+    </div>
+
+    <label for="professionalSkills">Tell us what you do professionally or what skills you have: <span class="required-star">*</span></label>
+    <textarea id="professionalSkills" name="professionalSkills" rows="3" required></textarea>
+
+    <label for="teachContribute">What would you be able to teach, demonstrate, or contribute? <span class="required-star">*</span></label>
+    <textarea id="teachContribute" name="teachContribute" rows="3" required></textarea>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section>
+    <h2>Section 3: Alignment & Vision</h2>
+    <label for="whyEvent">Why does this event matter to you? <span class="required-star">*</span></label>
+    <textarea id="whyEvent" name="whyEvent" rows="3" required></textarea>
+
+    <label for="generationalWealth">What does “generational wealth” mean to you personally? <span class="required-star">*</span></label>
+    <textarea id="generationalWealth" name="generationalWealth" rows="3" required></textarea>
+
+    <label for="contribution">How do you see yourself contributing to building stronger families and community? <span class="required-star">*</span></label>
+    <textarea id="contribution" name="contribution" rows="3" required></textarea>
+  </section>
+
+  <!-- SECTION 4 -->
+  <section>
+    <h2>Section 4: Experience & Commitment</h2>
+    <label>Have you ever helped plan or work at an event before? <span class="required-star">*</span></label>
+    <div class="radio-group" id="eventExperienceGroup">
+      <label><input type="radio" name="eventExperience" value="Yes" required /> Yes</label>
+      <label><input type="radio" name="eventExperience" value="No" /> No</label>
+    </div>
+
+    <label for="eventRoleExplain" id="eventRoleExplainLabel" class="hidden">If yes, explain your role:</label>
+    <textarea id="eventRoleExplain" name="eventRoleExplain" rows="3" class="hidden"></textarea>
+
+    <label>How much time can you realistically commit leading up to the event? <span class="required-star">*</span></label>
+    <div class="radio-group" id="timeCommitmentGroup">
+      <label><input type="radio" name="timeCommitment" value="A few hours a week" required /> A few hours a week</label>
+      <label><input type="radio" name="timeCommitment" value="Weekly meetings + tasks" /> Weekly meetings + tasks</label>
+      <label><input type="radio" name="timeCommitment" value="Full involvement (core team level)" /> Full involvement (core team level)</label>
+    </div>
+
+    <label>Are you open to being part of a team with shared leadership and accountability? <span class="required-star">*</span></label>
+    <div class="radio-group" id="sharedLeadershipGroup">
+      <label><input type="radio" name="sharedLeadership" value="Yes" required /> Yes</label>
+      <label><input type="radio" name="sharedLeadership" value="No" /> No</label>
+      <label><input type="radio" name="sharedLeadership" value="Need more info" /> Need more info</label>
+    </div>
+  </section>
+
+  <!-- SECTION 5 -->
+  <section>
+    <h2>Section 5: Family & Community</h2>
+    <label>Will you be attending with children? <span class="required-star">*</span></label>
+    <div class="radio-group" id="childrenGroup">
+      <label><input type="radio" name="attendingWithChildren" value="Yes" required /> Yes</label>
+      <label><input type="radio" name="attendingWithChildren" value="No" /> No</label>
+    </div>
+
+    <label for="childrenInterests" id="childrenInterestsLabel" class="hidden">If yes, what are your children naturally interested in or good at?</label>
+    <textarea id="childrenInterests" name="childrenInterests" rows="3" class="hidden"></textarea>
+  </section>
+
+  <!-- SECTION 6 -->
+  <section>
+    <h2>Section 6: Ideas & Input</h2>
+    <label for="oneThing">What is ONE thing you would love to see included in this event? <span class="required-star">*</span></label>
+    <textarea id="oneThing" name="oneThing" rows="3" required></textarea>
+
+    <label for="resourcesAccess">Do you have access to land, resources, or connections that could support this event? <span class="required-star">*</span></label>
+    <textarea id="resourcesAccess" name="resourcesAccess" rows="3" required></textarea>
+  </section>
+
+  <!-- FINAL SECTION -->
+  <section>
+    <h2>Final Section</h2>
+    <label for="whyCoreTeam">Why should you be part of the CORE team for this experience? <span class="required-star">*</span></label>
+    <textarea id="whyCoreTeam" name="whyCoreTeam" rows="3" required></textarea>
+
+    <label for="anythingElse">Anything else you want us to know? (Optional)</label>
+    <textarea id="anythingElse" name="anythingElse" rows="3"></textarea>
+  </section>
+
+  <button type="submit">Submit Application</button>
+</form>
+
+<script>
+  // Show/hide conditional fields based on radio selections
+  const availabilityRadios = document.getElementsByName('availability');
+  const maybeExplain = document.getElementById('maybeExplain');
+  const maybeExplainLabel = document.getElementById('maybeExplainLabel');
+
+  const eventExperienceRadios = document.getElementsByName('eventExperience');
+  const eventRoleExplain = document.getElementById('eventRoleExplain');
+  const eventRoleExplainLabel = document.getElementById('eventRoleExplainLabel');
+
+  const childrenRadios = document.getElementsByName('attendingWithChildren');
+  const childrenInterests = document.getElementById('childrenInterests');
+  const childrenInterestsLabel = document.getElementById('childrenInterestsLabel');
+
+  function toggleMaybeExplain() {
+    const selected = [...availabilityRadios].find(r => r.checked);
+    if (selected && selected.value === 'Maybe') {
+      maybeExplain.classList.remove('hidden');
+      maybeExplainLabel.classList.remove('hidden');
+      maybeExplain.setAttribute('required', 'required');
+    } else {
+      maybeExplain.classList.add('hidden');
+      maybeExplainLabel.classList.add('hidden');
+      maybeExplain.removeAttribute('required');
+      maybeExplain.value = '';
+    }
+  }
+
+  function toggleEventRoleExplain() {
+    const selected = [...eventExperienceRadios].find(r => r.checked);
+    if (selected && selected.value === 'Yes') {
+      eventRoleExplain.classList.remove('hidden');
+      eventRoleExplainLabel.classList.remove('hidden');
+      eventRoleExplain.setAttribute('required', 'required');
+    } else {
+      eventRoleExplain.classList.add('hidden');
+      eventRoleExplainLabel.classList.add('hidden');
+      eventRoleExplain.removeAttribute('required');
+      eventRoleExplain.value = '';
+    }
+  }
+
+  function toggleChildrenInterests() {
+    const selected = [...childrenRadios].find(r => r.checked);
+    if (selected && selected.value === 'Yes') {
+      childrenInterests.classList.remove('hidden');
+      childrenInterestsLabel.classList.remove('hidden');
+      childrenInterests.setAttribute('required', 'required');
+    } else {
+      childrenInterests.classList.add('hidden');
+      childrenInterestsLabel.classList.add('hidden');
+      childrenInterests.removeAttribute('required');
+      childrenInterests.value = '';
+    }
+  }
+
+  availabilityRadios.forEach(radio => radio.addEventListener('change', toggleMaybeExplain));
+  eventExperienceRadios.forEach(radio => radio.addEventListener('change', toggleEventRoleExplain));
+  childrenRadios.forEach(radio => radio.addEventListener('change', toggleChildrenInterests));
+
+  // Initialize visibility on page load
+  window.addEventListener('DOMContentLoaded', () => {
+    toggleMaybeExplain();
+    toggleEventRoleExplain();
+    toggleChildrenInterests();
+  });
+</script>
+
+</body>
+</html>
